@@ -424,3 +424,12 @@ const messages = [
     "VIDD VÉGIG AZ ÖTLETEIDET!",
     "VIGYÉL EGY JÓ HÍRT!",
 ];
+
+const messageBox = document .querySelector('#messageBox')
+const messageButton = document.querySelector('#messageButton')
+
+messageButton.addEventListener('click', ujUzenet)
+function ujUzenet() {   
+    const veletlen = Math.floor( Math.random() * messages.length)
+    messageBox.textContent = messeges[veletlen]
+}

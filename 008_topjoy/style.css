@@ -2,7 +2,6 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-
 }
 
 html {
@@ -11,7 +10,6 @@ html {
 
 body {
     background: #1C203A;
-    color: white;
     font-family: Arial, Helvetica, sans-serif;
     display: flex;
     justify-content: center;
@@ -20,29 +18,27 @@ body {
 }
 
 .container {
-    /* border: 1px solid white; */
+    /* border-left: 10px solid red;
+    border-top: 10px solid white;
+    border-right: 10px solid green;
+    border-bottom: 10px solid yellow; */
     width: 75%;
     display: flex;
     flex-direction: column;
     align-items: center;
-
-    
 }
 
 .img-container {
-        margin-bottom: 1rem;
-        
+    margin-bottom: 1rem;
 }
 
 .img-fluid {
     width: 100%;
     height: auto;
-
-
 }
 
 .message-box,
-.costume-button {
+.custom-button {
     color: white;
     width: 100%;
     height: 5rem;
@@ -53,18 +49,16 @@ body {
     border: none;
 }
 
-
 .message-box {
-
-    background-color: green;
+    background: #23AF6B;
 }
 
-.costume-button {
-    background-color: darkgreen;
+.custom-button {
+    background: #28A745;
     cursor: pointer;
-    transition: filter ease 0.5;
+    transition: filter ease .5s;
 }
 
-.costume-button:hover {
+.custom-button:hover {
     filter: grayscale(50%);
 }

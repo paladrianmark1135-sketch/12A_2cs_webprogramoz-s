@@ -15,48 +15,49 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
+    color: white;
 }
 
 .container {
-    /* border-left: 10px solid red;
-    border-top: 10px solid white;
-    border-right: 10px solid green;
-    border-bottom: 10px solid yellow; */
+    /* border: 1px solid white; */
     width: 75%;
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
-.img-container {
+.image-container {
     margin-bottom: 1rem;
 }
 
 .img-fluid {
-    width: 100%;
+    max-width: 100%;
     height: auto;
 }
 
-.message-box,
-.custom-button {
-    color: white;
+.message-box, .custom-button {
     width: 100%;
-    height: 5rem;
-    text-align: center;
-    line-height: 5rem;
+    height: 4rem;
     border-radius: 0.5rem;
-    font-size: 1.5rem;
+    text-align: center;
+    line-height: 4rem;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */ 
     border: none;
 }
 
 .message-box {
     background: #23AF6B;
+    font-size: 1.5rem;
 }
 
 .custom-button {
-    background: #28A745;
+    background: #198754;
+    color: white;
+    font-size: 1.1rem;
     cursor: pointer;
-    transition: filter ease .5s;
+    transition: filter 0.5s ease;
 }
 
 .custom-button:hover {
